@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Environment files
+.env
+
+# Database
+*.db
+*.sqlite3
+
+# Generated model files
+global_models/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Tools
+.zencoder/
+.zenflow/
+
+# Docker
+.env.docker
+
+# Logs
+*.log

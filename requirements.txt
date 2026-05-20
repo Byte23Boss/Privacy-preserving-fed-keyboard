@@ -1,0 +1,12 @@
+Flask>=2.3
+Flask-SQLAlchemy>=3.0
+Flask-Migrate>=4.0
+Flask-Marshmallow>=0.16
+marshmallow>=3.19
+marshmallow-sqlalchemy>=0.28
+SQLAlchemy>=2.0
+celery>=5.3
+redis>=4.6
+requests>=2.30
+numpy>=1.26
+pymysql>=1.0
